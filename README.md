@@ -1,9 +1,6 @@
 # Neodymium Cursor Pack
 
-Please extract the `.zip` file to your user icon directory (usually `~/.icons`).  
-
-You might get a nested `.zip` file; extract that too.  
-> Apologies for the unnecessary amounts of nested zips and folders.
+Extract the `.zip` file to your user icon directory (usually `~/.icons`).  
 
 This cursor pack was built with `xcursorgen`.
 
